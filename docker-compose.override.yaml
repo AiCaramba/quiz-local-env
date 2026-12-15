@@ -1,0 +1,5 @@
+include:
+  - path:
+    - ../collections/docker-compose.override.yaml
+  - path:
+    - ../users/docker-compose.override.yaml
